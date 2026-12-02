@@ -6,7 +6,7 @@
 
 **Assistente de TI · Engenharia da Computação · Desenvolvimento**
 
-[![Portfólio](https://img.shields.io/badge/PIXEL_DEV_STATION-0A151D?style=for-the-badge&logo=githubpages&logoColor=7DF2BF)](https://lv1n1.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-101B25?style=for-the-badge&logo=linkedin&logoColor=81C8EF)](https://www.linkedin.com/in/lvifonseca/) [![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-211C20?style=for-the-badge&logo=readthedocs&logoColor=F4CE83)](https://lv1n1.github.io/Portfolio/curriculo.html)
+[![Portfólio](https://img.shields.io/badge/PIXEL_DEV_STATION-0A151D?style=for-the-badge&logo=githubpages&logoColor=7DF2BF)](https://lv1n1.github.io/Portfolio/?v=9) [![LinkedIn](https://img.shields.io/badge/LinkedIn-101B25?style=for-the-badge&logo=linkedin&logoColor=81C8EF)](https://www.linkedin.com/in/lvifonseca/) [![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-211C20?style=for-the-badge&logo=readthedocs&logoColor=F4CE83)](https://lv1n1.github.io/Portfolio/curriculo.html)
 
 </div>
 
