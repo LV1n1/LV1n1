@@ -1,42 +1,43 @@
 <div align="center">
 
+<img src="./assets/nocturne.svg" alt="Nocturne — refúgio noturno em pixel art, com computadores, cachorro e referências a jogos retrô" width="100%">
+
 # Luiz Vinícius Fonseca
 
-**IT Support · Computer Engineering · Software Development**
+**Suporte de TI · Engenharia da Computação · Desenvolvimento de software**
 
-[![Portfolio](https://img.shields.io/badge/PORTFÓLIO-182b36?style=for-the-badge&logo=githubpages&logoColor=9ad9bc)](https://lv1n1.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-234658?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lvifonseca/) [![Currículo](https://img.shields.io/badge/CURRÍCULO-40564e?style=for-the-badge&logo=readthedocs&logoColor=white)](https://lv1n1.github.io/Portfolio/curriculo.html)
+[Portfólio](https://lv1n1.github.io/Portfolio/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/lvifonseca/) &nbsp;·&nbsp; [Currículo](https://lv1n1.github.io/Portfolio/curriculo.html)
 
-<img src="./assets/estacao-noturna.svg" width="100%" alt="Refúgio pixel art: computadores, Pokémon animado, cachorro, futebol e um pequeno vigilante"/>
-
-<sub>Assistente de TI · Estudante de Engenharia da Computação · Criando projetos que gostaria de usar.</sub>
+<img src="./assets/vigilante.svg" width="112" alt="Pequeno Vigilante sentado"> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="36" alt="Pikachu animado">
 
 </div>
 
 ## Tecnologias
 
-**Desenvolvimento e ferramentas**
+**Experiência prática e projetos**
 
-[![Python, HTML, CSS, C#, SQL, MySQL, SQLite, Git e GitHub](https://skillicons.dev/icons?i=python,html,css,cs,mysql,sqlite,git,github,vscode,windows&theme=dark)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=python,html,css,cs,mysql,sqlite,fastapi,supabase,git,github,vscode,windows&theme=dark&perline=6" alt="Python, HTML, CSS, C#, MySQL, SQLite, FastAPI, Supabase, Git, GitHub, VS Code, Windows">
 
-**Em evolução / utilizadas em projetos**
+**Em estudo e aprofundamento**
 
-[![JavaScript, Java, Django, FastAPI, Supabase, Docker, Spring, Arduino](https://skillicons.dev/icons?i=js,java,django,fastapi,supabase,docker,spring,arduino&theme=dark)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=js,java,django,arduino&theme=dark" alt="JavaScript, Java, Django e Arduino/ESP32">
 
-<sub>Infraestrutura: Windows · Service Desk · Hardware · TCP/IP · DNS · DHCP · VPN · VLAN</sub>
+<sub>Infraestrutura: Windows · Redes · Hardware · DNS · DHCP · VPN · VLAN · Suporte técnico</sub>
 
-## Projetos selecionados
+## Projetos
 
-| Projeto | Descrição | Fase |
+| Projeto | Área | Fase |
 | :--- | :--- | :--- |
-| [**Vigília AI**](https://github.com/LV1n1/vigilia-ai-olimpo) | Estúdio local de produção audiovisual com agentes de IA | Em desenvolvimento |
-| **PetDex** | Adoção e apoio animal em uma interface inspirada nos jogos retrô | Em desenvolvimento |
-| [**Meu Orçamento Inteligente**](https://github.com/LV1n1/meu-orcamento-inteligente) | Aplicação financeira com FastAPI e IA | MVP |
-| **Sala Inteligente** | Automação e monitoramento com ESP32 e sensores | Acadêmico |
-| **Gestão de Academia** | Sistema de gestão com C# e MySQL | Acadêmico |
-| [**Portfólio**](https://github.com/LV1n1/Portfolio) | Meu espaço pessoal e vitrine de projetos | Em evolução |
+| **PetDex** | Tecnologia e bem-estar animal | Em desenvolvimento |
+| **Vigília AI** | Automação audiovisual com agentes | Em desenvolvimento |
+| **Meu Orçamento Inteligente** | Aplicação financeira com IA | MVP |
+| **Sala Inteligente** | IoT e automação | Acadêmico |
+| **Gestão de Academia** | Sistema de gestão | Acadêmico |
+| [**Vaga Pronta**](https://github.com/LV1n1/vaga-pronta) | Aplicação web | Projeto pessoal |
+| [**Portfólio**](https://lv1n1.github.io/Portfolio/) | Identidade digital | Publicado |
 
 <div align="center">
 
-<sub>Entre um commit e outro: RPG, Pokémon, computadores, futebol e cachorros.</sub>
+<sub>Entre tecnologia, código e pixels.</sub>
 
 </div>
