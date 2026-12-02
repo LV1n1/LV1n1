@@ -6,13 +6,13 @@
 
 **Suporte de TI · Engenharia da Computação · Desenvolvimento de software**
 
-[Portfólio](https://lv1n1.github.io/Portfolio/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/lvifonseca/) &nbsp;·&nbsp; [Currículo](https://lv1n1.github.io/Portfolio/curriculo.html)
+[**Explorar meu quarto interativo ↗**](https://lv1n1.github.io/Portfolio/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/lvifonseca/) &nbsp;·&nbsp; [Currículo](https://lv1n1.github.io/Portfolio/curriculo.html)
 
 <img src="./assets/vigilante.svg" width="112" alt="Pequeno Vigilante sentado"> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="36" alt="Pikachu animado">
 
 </div>
 
-## Tecnologias
+## Stack
 
 **Experiência prática e projetos**
 
@@ -38,6 +38,6 @@
 
 <div align="center">
 
-<sub>Entre tecnologia, código e pixels.</sub>
+<sub>Nocturne · tecnologia, código e pixels.</sub>
 
 </div>
