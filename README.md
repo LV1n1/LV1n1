@@ -1,43 +1,50 @@
 <div align="center">
 
-<img src="./assets/nocturne.svg" alt="Nocturne — refúgio noturno em pixel art, com computadores, cachorro e referências a jogos retrô" width="100%">
+<img src="./assets/pixel-workstation.svg" width="100%" alt="Pixel Dev Station — computadores CRT, código e terminal em pixel art">
 
 # Luiz Vinícius Fonseca
 
-**Suporte de TI · Engenharia da Computação · Desenvolvimento de software**
+**Assistente de TI · Engenharia da Computação · Desenvolvimento**
 
-[**Explorar meu quarto interativo ↗**](https://lv1n1.github.io/Portfolio/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/lvifonseca/) &nbsp;·&nbsp; [Currículo](https://lv1n1.github.io/Portfolio/curriculo.html)
-
-<img src="./assets/vigilante.svg" width="112" alt="Pequeno Vigilante sentado"> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="36" alt="Pikachu animado">
+[![Portfólio](https://img.shields.io/badge/PIXEL_DEV_STATION-0A151D?style=for-the-badge&logo=githubpages&logoColor=7DF2BF)](https://lv1n1.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-101B25?style=for-the-badge&logo=linkedin&logoColor=81C8EF)](https://www.linkedin.com/in/lvifonseca/) [![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-211C20?style=for-the-badge&logo=readthedocs&logoColor=F4CE83)](https://lv1n1.github.io/Portfolio/curriculo.html)
 
 </div>
+
+```text
+lvf@portfolio:~$ whoami
+Assistente de TI | Engenharia da Computação
+Software · Infraestrutura · Automação
+```
 
 ## Stack
 
 **Experiência prática e projetos**
 
-<img src="https://skillicons.dev/icons?i=python,html,css,cs,mysql,sqlite,fastapi,supabase,git,github,vscode,windows&theme=dark&perline=6" alt="Python, HTML, CSS, C#, MySQL, SQLite, FastAPI, Supabase, Git, GitHub, VS Code, Windows">
+<img src="https://skillicons.dev/icons?i=python,html,css,cs,mysql,sqlite,fastapi,supabase,git,github,vscode,windows&theme=dark&perline=6" alt="Python, HTML, CSS, C#, MySQL, SQLite, FastAPI, Supabase, Git, GitHub, VS Code e Windows">
 
-**Em estudo e aprofundamento**
+**Estudos e aprofundamento**
 
-<img src="https://skillicons.dev/icons?i=js,java,django,arduino&theme=dark" alt="JavaScript, Java, Django e Arduino/ESP32">
+<img src="https://skillicons.dev/icons?i=js,java,django,arduino&theme=dark" alt="JavaScript, Java, Django e ESP32">
 
-<sub>Infraestrutura: Windows · Redes · Hardware · DNS · DHCP · VPN · VLAN · Suporte técnico</sub>
+Infraestrutura: Windows · redes · hardware · DNS · DHCP · VPN · VLAN · suporte técnico.
 
-## Projetos
+## Projetos selecionados
 
 | Projeto | Área | Fase |
 | :--- | :--- | :--- |
-| **PetDex** | Tecnologia e bem-estar animal | Em desenvolvimento |
-| **Vigília AI** | Automação audiovisual com agentes | Em desenvolvimento |
-| **Meu Orçamento Inteligente** | Aplicação financeira com IA | MVP |
-| **Sala Inteligente** | IoT e automação | Acadêmico |
-| **Gestão de Academia** | Sistema de gestão | Acadêmico |
-| [**Vaga Pronta**](https://github.com/LV1n1/vaga-pronta) | Aplicação web | Projeto pessoal |
-| [**Portfólio**](https://lv1n1.github.io/Portfolio/) | Identidade digital | Publicado |
+| PetDex | Tecnologia e apoio animal | Em desenvolvimento |
+| Vigília AI | Produção audiovisual com agentes | Em desenvolvimento |
+| Meu Orçamento Inteligente | Finanças e IA | MVP |
+| Sala Inteligente | IoT e automação | Acadêmico |
+| Gestão de Academia | Sistemas de gestão | Acadêmico |
+| [Vaga Pronta](https://github.com/LV1n1/vaga-pronta) | Aplicação web | Projeto pessoal |
+| [Java](https://github.com/LV1n1/Java---basico---dio) | Fundamentos e POO | Estudos |
+| [Pixel Dev Station](https://lv1n1.github.io/Portfolio/) | Portfólio interativo | Publicado |
 
 <div align="center">
 
-<sub>Nocturne · tecnologia, código e pixels.</sub>
+[**Explore os projetos e o terminal interativo ↗**](https://lv1n1.github.io/Portfolio/#projetos)
+
+<sub>PIXEL DEV STATION · código e pixels.</sub>
 
 </div>
