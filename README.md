@@ -1,30 +1,42 @@
-![Pixel art de uma bancada de TI no sertão à noite, com um cachorro e uma bola ao lado do computador](assets/bancada-do-vini.png)
+<div align="center">
 
-# Opa, eu sou o Vini 👋
+# Luiz Vinícius Fonseca
 
-Sou do Rio Grande do Norte, trabalho com suporte de TI e curso Engenharia da Computação. Meu dia costuma começar com Windows, rede ou uma impressora que resolveu dar trabalho. Quando sobra tempo, gosto de pegar uma ideia minha e programar até ver ela funcionando.
+**IT Support · Computer Engineering · Software Development**
 
-### O que anda aberto na minha máquina
+[![Portfolio](https://img.shields.io/badge/PORTFÓLIO-182b36?style=for-the-badge&logo=githubpages&logoColor=9ad9bc)](https://lv1n1.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-234658?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lvifonseca/) [![Currículo](https://img.shields.io/badge/CURRÍCULO-40564e?style=for-the-badge&logo=readthedocs&logoColor=white)](https://lv1n1.github.io/Portfolio/curriculo.html)
 
-| Projeto | O que estou fazendo |
-| --- | --- |
-| **Vigília AI** | Um estúdio local com oito agentes de IA para produzir os vídeos do Vigília Zero. Junta Python, animação, áudio e meu gosto por histórias do interior do Nordeste. |
-| **PetDex** | Uma aplicação em desenvolvimento para encontrar animais para adoção e pontos de apoio. A interface tem um pé nos jogos retrô. |
-| **Portfólio** | Meu espaço para reunir trabalhos e acompanhar minha evolução. [Abrir repositório ↗](https://github.com/LV1n1/Portfolio) |
+<img src="./assets/estacao-noturna.svg" width="100%" alt="Refúgio pixel art: computadores, Pokémon animado, cachorro, futebol e um pequeno vigilante"/>
 
-### Minha bancada
+<sub>Assistente de TI · Estudante de Engenharia da Computação · Criando projetos que gostaria de usar.</sub>
 
-- **No trabalho** uso Windows, diagnóstico de redes, suporte a estações e scripts para automatizar tarefas repetitivas.
-- **Nos projetos** uso Python, HTML, CSS e SQL. Já trabalhei com C# e MySQL em um sistema de academia e com ESP32 em uma sala inteligente.
-- **Nos estudos** estou aprofundando JavaScript e Django com a PetDex. Também tenho [exercícios de Java](https://github.com/LV1n1/Java---basico---dio) por aqui.
+</div>
 
-Fora do teclado, gosto de RPG, anime, futebol e cachorro. Em dia de jogo do Corinthians, o código pode esperar até o intervalo. 🖤🤍
+## Tecnologias
 
-[Me encontra no LinkedIn ↗](https://www.linkedin.com/in/luiz-fonseca-725269238)
+**Desenvolvimento e ferramentas**
 
-<details>
-<summary>🐍 Ver a cobrinha das contribuições</summary>
+[![Python, HTML, CSS, C#, SQL, MySQL, SQLite, Git e GitHub](https://skillicons.dev/icons?i=python,html,css,cs,mysql,sqlite,git,github,vscode,windows&theme=dark)](https://skillicons.dev)
 
-![Cobrinha das contribuições](https://raw.githubusercontent.com/LV1n1/LV1n1/output/github-contribution-grid-snake.svg)
+**Em evolução / utilizadas em projetos**
 
-</details>
+[![JavaScript, Java, Django, FastAPI, Supabase, Docker, Spring, Arduino](https://skillicons.dev/icons?i=js,java,django,fastapi,supabase,docker,spring,arduino&theme=dark)](https://skillicons.dev)
+
+<sub>Infraestrutura: Windows · Service Desk · Hardware · TCP/IP · DNS · DHCP · VPN · VLAN</sub>
+
+## Projetos selecionados
+
+| Projeto | Descrição | Fase |
+| :--- | :--- | :--- |
+| [**Vigília AI**](https://github.com/LV1n1/vigilia-ai-olimpo) | Estúdio local de produção audiovisual com agentes de IA | Em desenvolvimento |
+| **PetDex** | Adoção e apoio animal em uma interface inspirada nos jogos retrô | Em desenvolvimento |
+| [**Meu Orçamento Inteligente**](https://github.com/LV1n1/meu-orcamento-inteligente) | Aplicação financeira com FastAPI e IA | MVP |
+| **Sala Inteligente** | Automação e monitoramento com ESP32 e sensores | Acadêmico |
+| **Gestão de Academia** | Sistema de gestão com C# e MySQL | Acadêmico |
+| [**Portfólio**](https://github.com/LV1n1/Portfolio) | Meu espaço pessoal e vitrine de projetos | Em evolução |
+
+<div align="center">
+
+<sub>Entre um commit e outro: RPG, Pokémon, computadores, futebol e cachorros.</sub>
+
+</div>
